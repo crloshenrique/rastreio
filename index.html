@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Rastreio</title>
+</head>
+
+<footer>
+  <a href="https://www.siterastreio.com.br/" target="_blank">Rastreamento</a>
+</footer>
+
+<body>
+
+  <h1>Cadastrar Encomenda</h1>
+
+  <form id="form-encomenda">
+    <label>Descrição</label>
+    <input type="text" id="descricao" placeholder="Ex: Tênis Nike" required>
+
+    <label>Código de Rastreio</label>
+    <input type="text" id="codigo" placeholder="Ex: AA123456789BR" required>
+
+    <label>Plataforma</label>
+    <input type="text" id="plataforma" placeholder="Ex: Shopee, Amazon..." required>
+
+    <button type="submit">Cadastrar</button>
+  </form>
+
+  <p id="mensagem"></p>
+
+<hr>
+<h2>Testar Rastreio</h2>
+<input type="text" id="codigo-teste" placeholder="Ex: AA123456789BR">
+<button onclick="testarRastreio()">Rastrear</button>
+<pre id="resultado"></pre>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="script.js"></script>
+</body>
+</html>
